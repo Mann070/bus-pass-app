@@ -9,7 +9,7 @@ interface NavbarProps {
 
 const Navbar: React.FC<NavbarProps> = ({ currentView, onViewChange }) => {
   return (
-    <nav className="bg-[#4a90e2] h-[50px] flex items-center relative flex-shrink-0 z-50">
+    <nav className="bg-[#4a90e2] h-[35px] flex items-center relative flex-shrink-0 z-50">
 
       <div className="flex justify-between items-center w-full px-12">
         {/* Profile Icon */}

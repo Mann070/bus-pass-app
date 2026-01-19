@@ -59,7 +59,7 @@ const PassCard: React.FC<PassCardProps> = ({ user }) => {
           
           
           {/* QR Code - Overlapping the bottom edge */}
-          <div className="absolute bottom-0 left-1/2 -translate-x-1/2 translate-y-[35%] bg-white p-2 shadow-md z-30 border border-gray-200 rounded-sm">
+<div className="absolute bottom-0 left-1/2 -translate-x-1/2 translate-y-[35%] bg-white p-4 z-30 border border-white rounded-sm">
 
             <img 
               src={`https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=${user.registerNumber}`} 
@@ -69,10 +69,10 @@ const PassCard: React.FC<PassCardProps> = ({ user }) => {
           </div>
         </div>
 
-        {/* Identity Details Section - pt-12 to accommodate the QR code overlap */}
+        {/* Identity Details Section - pt-8 to accommodate the QR code overlap */}
         <div className="flex-1 flex flex-col items-center pt-12 overflow-hidden">
           {/* Name - Semi-bold for refined look */}
-          <h2 className="text-[28px] font-semibold text-black tracking-tight leading-none uppercase">
+<h2 className="text-[28px] font-semibold text-black tracking-tight leading-none uppercase -mt-3">
             {user.name}
           </h2>
           
